@@ -66,7 +66,7 @@
             <div id="conflictBox" class="notice warn spaced" hidden><b>Conflito de sincronização</b><p id="conflictText" class="spaced"></p><div class="actions spaced"><button class="compact" onclick="backup()">Backup local</button><button class="compact" onclick="chooseRemote()">Usar nuvem</button><button class="compact danger" onclick="chooseLocal()">Enviar dados locais</button></div></div>
             <div id="signedIn" hidden class="spaced"><div class="cloudinfo"><b id="account"></b><p class="helper" id="lastSync"></p></div><div class="actions spaced"><button class="primary" id="syncNow" onclick="sync()">Sincronizar agora</button><button onclick="logout()">Sair</button></div><p class="helper spaced">As mudanças são salvas neste navegador e sincronizadas automaticamente. A consulta à nuvem ocorre a cada 15 segundos quando conectado.</p></div>
             <form id="loginForm" class="spaced">
-              <label>URL do projeto<input id="projectUrl" type="url" required placeholder="https://seu-projeto.supabase.co" autocomplete="off"></label>
+              <label>URL do projeto<input id="projectUrl" value="https://jkgpqhvuorsibqpecwdw.supabase.co" type="url" required placeholder="https://seu-projeto.supabase.co" autocomplete="off"></label>
               <label>Chave pública (publishable ou anon)<input id="projectKey" required autocomplete="off" placeholder="sb_publishable_..."><small>Não use a chave secreta ou service_role.</small></label>
               <label>E-mail da conta<input id="email" required type="email" autocomplete="username"></label>
               <label>Senha<input id="password" required type="password" autocomplete="current-password"></label>
