@@ -339,7 +339,7 @@ async function logout(){
  try{if(navigator.onLine&&cloud.session)await request('/auth/v1/logout?scope=local','POST',undefined,cloud.session.access_token)}catch(e){/* a sessão local ainda é removida */}
  finally{cloud.session=null;saveCloud();conflict=null;busy=false;setState('local','Dados locais','Conta desconectada. Os dados permanecem salvos neste navegador.');$('password').value=''}
 }
-$('projectUrl').value=cloud.url||'';$('projectKey').value=cloud.key||'';$('email').value=cloud.email||'';
+$('projectUrl').value=cloud.url||'https://jkgpqhvuorsibqpecwdw.supabase.co'||'';$('projectKey').value=cloud.key||'';$('email').value=cloud.email||'';
 if(cloud.session&&(!cloud.url||!cloud.key||!cloud.session.user?.id)){cloud.session=null;}
 window.addEventListener('online',()=>{if(cloud.session)queueSync()});
 window.addEventListener('offline',()=>{if(cloud.session)setState('wait','Sem internet','Os dados continuam salvos localmente. A sincronização será retomada quando a internet voltar.')});
